@@ -1,0 +1,133 @@
+package codigoFuente.modelo;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import codigoFuente.modelo.descuento.Descuento;
+import codigoFuente.modelo.descuento.DescuentoArticulo;
+import codigoFuente.modelo.descuento.DescuentoCategoria;
+import codigoFuente.modelo.descuento.DescuentoVenta;
+import codigoFuente.modelo.pago.Pago;
+import codigoFuente.modelo.pago.PagoEfectivo;
+import codigoFuente.modelo.pago.PagoTarjeta;
+import codigoFuente.modelo.pago.PagoTransferencia;
+
+public class Ticket {
+    //Atributos
+    private String idVenta;
+    private String fechaVenta;
+    private List<DetalleVenta> detallesVenta;
+    private List<Descuento> descuentos;
+    private Pago pago;
+    //Constructor
+    public Ticket(Venta venta) {
+        this.idVenta = venta.obtenerIdVenta();
+        this.fechaVenta = venta.obtenerFechaVenta();
+        this.detallesVenta = new ArrayList<>();
+        this.descuentos = new ArrayList<>();
+        for (DetalleVenta detalle : venta.obtenerDetallesVenta()) {
+            this.detallesVenta.add(copiarDetalle(detalle));
+        }
+        for (Descuento descuento : venta.obtenerDescuentos()) {
+            this.descuentos.add(copiarDescuento(descuento));
+        }
+        this.pago = copiarPago(venta.obtenerPago());
+    }
+    //métodos de acceso
+    public String obtenerIdVenta() {
+        return idVenta;
+    }
+    public String obtenerFechaVenta() {
+        return fechaVenta;
+    }
+    public List<DetalleVenta> obtenerDetallesVenta() {
+        List<DetalleVenta> copia = new ArrayList<>();
+        for (DetalleVenta detalle : detallesVenta) {
+            copia.add(copiarDetalle(detalle));
+        }
+        return List.copyOf(copia);
+    }
+    public List<Descuento> obtenerDescuentos() {
+        List<Descuento> copia = new ArrayList<>();
+        for (Descuento descuento : descuentos) {
+            copia.add(copiarDescuento(descuento));
+        }
+        return List.copyOf(copia);
+    }
+    public Pago obtenerPago() {
+        return copiarPago(pago);
+    }
+    //métodos de clase
+    private DetalleVenta copiarDetalle(DetalleVenta detalle) {
+        return new DetalleVenta(
+            detalle.obtenerIdDetalleVenta(),
+            detalle.obtenerIdArticulo(),
+            detalle.obtenerNombreArticulo(),
+            detalle.obtenerCantidad(),
+            detalle.obtenerPrecioUnitario(),
+            detalle.obtenerSubtotal()
+        );
+    }
+    private Descuento copiarDescuento(Descuento descuento) {
+        if (descuento instanceof DescuentoArticulo) {
+            DescuentoArticulo descuentoArticulo = (DescuentoArticulo) descuento;
+            return new DescuentoArticulo(
+                descuento.obtenerIdDescuento(),
+                descuento.obtenerNombreDescuento(),
+                descuento.obtenerDescripcionDescuento(),
+                descuento.obtenerPorcentajeDescuento(),
+                descuento.obtenerEstaActivoDescuento(),
+                descuentoArticulo.obtenerIdArticulo()
+            );
+        }
+        if (descuento instanceof DescuentoCategoria) {
+            DescuentoCategoria descuentoCategoria = (DescuentoCategoria) descuento;
+            return new DescuentoCategoria(
+                descuento.obtenerIdDescuento(),
+                descuento.obtenerNombreDescuento(),
+                descuento.obtenerDescripcionDescuento(),
+                descuento.obtenerPorcentajeDescuento(),
+                descuento.obtenerEstaActivoDescuento(),
+                descuentoCategoria.obtenerIdCategoria()
+            );
+        }
+        if (descuento instanceof DescuentoVenta) {
+            return new DescuentoVenta(
+                descuento.obtenerIdDescuento(),
+                descuento.obtenerNombreDescuento(),
+                descuento.obtenerDescripcionDescuento(),
+                descuento.obtenerPorcentajeDescuento(),
+                descuento.obtenerEstaActivoDescuento()
+            );
+        }
+        return null;
+    }
+    private Pago copiarPago(Pago pago) {
+        if (pago instanceof PagoEfectivo) {
+            PagoEfectivo pagoEfectivo = (PagoEfectivo) pago;
+            return new PagoEfectivo(
+                pago.obtenerIdPago(),
+                pago.obtenerImporte(),
+                pagoEfectivo.obtenerCantidadRecibida(),
+                pagoEfectivo.obtenerCambio()
+            );
+        }
+        if (pago instanceof PagoTarjeta) {
+            PagoTarjeta pagoTarjeta = (PagoTarjeta) pago;
+            return new PagoTarjeta(
+                pago.obtenerIdPago(),
+                pago.obtenerImporte(),
+                pagoTarjeta.obtenerNumeroDeTarjeta()
+            );
+        }
+        if (pago instanceof PagoTransferencia) {
+            PagoTransferencia pagoTransferencia = (PagoTransferencia) pago;
+            return new PagoTransferencia(
+                pago.obtenerIdPago(),
+                pago.obtenerImporte(),
+                pagoTransferencia.obtenerNumeroReferencia()
+            );
+        }
+        return null;
+    }
+}
