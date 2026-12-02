@@ -1,0 +1,252 @@
+[
+    {
+        "idArticulo": "ART001",
+        "nombreArticulo": "Cuaderno profesional",
+        "descripcionArticulo": "Cuaderno de 100 hojas",
+        "precioArticulo": 45.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD001",
+        "cantidadProducto": 34,
+        "idCategoria": "CAT001"
+    },
+    {
+        "idArticulo": "ART002",
+        "nombreArticulo": "Libreta pequeña",
+        "descripcionArticulo": "Libreta de bolsillo",
+        "precioArticulo": 25.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD002",
+        "cantidadProducto": 40,
+        "idCategoria": "CAT001"
+    },
+    {
+        "idArticulo": "ART003",
+        "nombreArticulo": "Resma de papel",
+        "descripcionArticulo": "Paquete de 500 hojas",
+        "precioArticulo": 120.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD003",
+        "cantidadProducto": 20,
+        "idCategoria": "CAT001"
+    },
+    {
+        "idArticulo": "ART004",
+        "nombreArticulo": "Block de notas",
+        "descripcionArticulo": "Block de notas adhesivas",
+        "precioArticulo": 35.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD004",
+        "cantidadProducto": 30,
+        "idCategoria": "CAT001"
+    },
+    {
+        "idArticulo": "ART005",
+        "nombreArticulo": "Papel milimétrico",
+        "descripcionArticulo": "Paquete de papel milimétrico",
+        "precioArticulo": 55.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD005",
+        "cantidadProducto": 15,
+        "idCategoria": "CAT001"
+    },
+    {
+        "idArticulo": "ART006",
+        "nombreArticulo": "Lápiz HB",
+        "descripcionArticulo": "Lápiz de grafito",
+        "precioArticulo": 8.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD006",
+        "cantidadProducto": 52,
+        "idCategoria": "CAT002"
+    },
+    {
+        "idArticulo": "ART007",
+        "nombreArticulo": "Borrador blanco",
+        "descripcionArticulo": "Borrador para lápiz",
+        "precioArticulo": 6.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD007",
+        "cantidadProducto": 80,
+        "idCategoria": "CAT002"
+    },
+    {
+        "idArticulo": "ART008",
+        "nombreArticulo": "Juego de geometría",
+        "descripcionArticulo": "Regla, escuadras y transportador",
+        "precioArticulo": 35.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD008",
+        "cantidadProducto": 25,
+        "idCategoria": "CAT002"
+    },
+    {
+        "idArticulo": "ART009",
+        "nombreArticulo": "Colores",
+        "descripcionArticulo": "Caja con 12 colores",
+        "precioArticulo": 48.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD009",
+        "cantidadProducto": 25,
+        "idCategoria": "CAT002"
+    },
+    {
+        "idArticulo": "ART010",
+        "nombreArticulo": "Pegamento escolar",
+        "descripcionArticulo": "Pegamento líquido de 125 ml",
+        "precioArticulo": 22.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD010",
+        "cantidadProducto": 40,
+        "idCategoria": "CAT002"
+    },
+    {
+        "idArticulo": "ART011",
+        "nombreArticulo": "Bolígrafo azul",
+        "descripcionArticulo": "Bolígrafo de tinta azul",
+        "precioArticulo": 7.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD011",
+        "cantidadProducto": 120,
+        "idCategoria": "CAT003"
+    },
+    {
+        "idArticulo": "ART012",
+        "nombreArticulo": "Bolígrafo negro",
+        "descripcionArticulo": "Bolígrafo de tinta negra",
+        "precioArticulo": 7.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD012",
+        "cantidadProducto": 100,
+        "idCategoria": "CAT003"
+    },
+    {
+        "idArticulo": "ART013",
+        "nombreArticulo": "Marcador permanente",
+        "descripcionArticulo": "Marcador de punta gruesa",
+        "precioArticulo": 18.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD013",
+        "cantidadProducto": 45,
+        "idCategoria": "CAT003"
+    },
+    {
+        "idArticulo": "ART014",
+        "nombreArticulo": "Corrector líquido",
+        "descripcionArticulo": "Corrector de 20 ml",
+        "precioArticulo": 15.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD014",
+        "cantidadProducto": 30,
+        "idCategoria": "CAT003"
+    },
+    {
+        "idArticulo": "ART015",
+        "nombreArticulo": "Folder tamaño carta",
+        "descripcionArticulo": "Folder de cartón",
+        "precioArticulo": 5.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD015",
+        "cantidadProducto": 150,
+        "idCategoria": "CAT003"
+    },
+    {
+        "idArticulo": "ART016",
+        "nombreArticulo": "Pintura acrílica",
+        "descripcionArticulo": "Pintura acrílica de 100 ml",
+        "precioArticulo": 32.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD016",
+        "cantidadProducto": 25,
+        "idCategoria": "CAT004"
+    },
+    {
+        "idArticulo": "ART017",
+        "nombreArticulo": "Pinceles",
+        "descripcionArticulo": "Juego de 6 pinceles",
+        "precioArticulo": 65.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD017",
+        "cantidadProducto": 15,
+        "idCategoria": "CAT004"
+    },
+    {
+        "idArticulo": "ART018",
+        "nombreArticulo": "Foami",
+        "descripcionArticulo": "Lámina de foami tamaño carta",
+        "precioArticulo": 8.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD018",
+        "cantidadProducto": 80,
+        "idCategoria": "CAT004"
+    },
+    {
+        "idArticulo": "ART019",
+        "nombreArticulo": "Cartulina de colores",
+        "descripcionArticulo": "Cartulina tamaño carta",
+        "precioArticulo": 6.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD019",
+        "cantidadProducto": 100,
+        "idCategoria": "CAT004"
+    },
+    {
+        "idArticulo": "ART020",
+        "nombreArticulo": "Silicón en barra",
+        "descripcionArticulo": "Barra de silicón delgada",
+        "precioArticulo": 4.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD020",
+        "cantidadProducto": 90,
+        "idCategoria": "CAT004"
+    },
+    {
+        "idArticulo": "ART021",
+        "nombreArticulo": "Tijeras",
+        "descripcionArticulo": "Tijeras escolares",
+        "precioArticulo": 25.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD021",
+        "cantidadProducto": 30,
+        "idCategoria": "CAT005"
+    },
+    {
+        "idArticulo": "ART022",
+        "nombreArticulo": "Cinta adhesiva",
+        "descripcionArticulo": "Cinta transparente",
+        "precioArticulo": 12.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD022",
+        "cantidadProducto": 50,
+        "idCategoria": "CAT005"
+    },
+    {
+        "idArticulo": "ART023",
+        "nombreArticulo": "Regla de 30 cm",
+        "descripcionArticulo": "Regla de plástico",
+        "precioArticulo": 10.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD023",
+        "cantidadProducto": 40,
+        "idCategoria": "CAT005"
+    },
+    {
+        "idArticulo": "ART024",
+        "nombreArticulo": "Sacapuntas",
+        "descripcionArticulo": "Sacapuntas sencillo",
+        "precioArticulo": 9.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD024",
+        "cantidadProducto": 60,
+        "idCategoria": "CAT005"
+    },
+    {
+        "idArticulo": "ART025",
+        "nombreArticulo": "Estuche escolar",
+        "descripcionArticulo": "Estuche para lápices",
+        "precioArticulo": 55.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD025",
+        "cantidadProducto": 20,
+        "idCategoria": "CAT005"
+    }
+]
