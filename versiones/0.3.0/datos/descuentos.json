@@ -1,0 +1,132 @@
+[
+    {
+        "tipoDescuento": "articulo",
+        "idDescuento": "DES001",
+        "nombreDescuento": "Lápiz con descuento",
+        "descripcionDescuento": "Descuento en lápiz HB",
+        "porcentajeDescuento": 10.0,
+        "estaActivoDescuento": true,
+        "idArticulo": "ART006"
+    },
+    {
+        "tipoDescuento": "articulo",
+        "idDescuento": "DES002",
+        "nombreDescuento": "Cuaderno con descuento",
+        "descripcionDescuento": "Descuento en cuaderno profesional",
+        "porcentajeDescuento": 15.0,
+        "estaActivoDescuento": true,
+        "idArticulo": "ART001"
+    },
+    {
+        "tipoDescuento": "articulo",
+        "idDescuento": "DES003",
+        "nombreDescuento": "Colores con descuento",
+        "descripcionDescuento": "Descuento en caja de colores",
+        "porcentajeDescuento": 5.0,
+        "estaActivoDescuento": true,
+        "idArticulo": "ART009"
+    },
+    {
+        "tipoDescuento": "articulo",
+        "idDescuento": "DES004",
+        "nombreDescuento": "Estuche con descuento",
+        "descripcionDescuento": "Descuento en estuche escolar",
+        "porcentajeDescuento": 20.0,
+        "estaActivoDescuento": true,
+        "idArticulo": "ART025"
+    },
+    {
+        "tipoDescuento": "articulo",
+        "idDescuento": "DES005",
+        "nombreDescuento": "Pintura con descuento",
+        "descripcionDescuento": "Descuento en pintura acrílica",
+        "porcentajeDescuento": 10.0,
+        "estaActivoDescuento": true,
+        "idArticulo": "ART016"
+    },
+    {
+        "tipoDescuento": "categoria",
+        "idDescuento": "DES006",
+        "nombreDescuento": "Descuento en papelería",
+        "descripcionDescuento": "Descuento en artículos de papelería",
+        "porcentajeDescuento": 5.0,
+        "estaActivoDescuento": true,
+        "idCategoria": "CAT001"
+    },
+    {
+        "tipoDescuento": "categoria",
+        "idDescuento": "DES007",
+        "nombreDescuento": "Descuento escolar",
+        "descripcionDescuento": "Descuento en productos escolares",
+        "porcentajeDescuento": 10.0,
+        "estaActivoDescuento": true,
+        "idCategoria": "CAT002"
+    },
+    {
+        "tipoDescuento": "categoria",
+        "idDescuento": "DES008",
+        "nombreDescuento": "Descuento de oficina",
+        "descripcionDescuento": "Descuento en artículos de oficina",
+        "porcentajeDescuento": 8.0,
+        "estaActivoDescuento": true,
+        "idCategoria": "CAT003"
+    },
+    {
+        "tipoDescuento": "categoria",
+        "idDescuento": "DES009",
+        "nombreDescuento": "Descuento en manualidades",
+        "descripcionDescuento": "Descuento en materiales de manualidades",
+        "porcentajeDescuento": 12.0,
+        "estaActivoDescuento": true,
+        "idCategoria": "CAT004"
+    },
+    {
+        "tipoDescuento": "categoria",
+        "idDescuento": "DES010",
+        "nombreDescuento": "Descuento en accesorios",
+        "descripcionDescuento": "Descuento en accesorios",
+        "porcentajeDescuento": 7.0,
+        "estaActivoDescuento": true,
+        "idCategoria": "CAT005"
+    },
+    {
+        "tipoDescuento": "venta",
+        "idDescuento": "DES011",
+        "nombreDescuento": "Descuento de bienvenida",
+        "descripcionDescuento": "Descuento para nuevos clientes",
+        "porcentajeDescuento": 5.0,
+        "estaActivoDescuento": true
+    },
+    {
+        "tipoDescuento": "venta",
+        "idDescuento": "DES012",
+        "nombreDescuento": "Descuento de temporada",
+        "descripcionDescuento": "Descuento especial de temporada",
+        "porcentajeDescuento": 10.0,
+        "estaActivoDescuento": true
+    },
+    {
+        "tipoDescuento": "venta",
+        "idDescuento": "DES013",
+        "nombreDescuento": "Descuento por compra grande",
+        "descripcionDescuento": "Descuento por compra de alto importe",
+        "porcentajeDescuento": 15.0,
+        "estaActivoDescuento": true
+    },
+    {
+        "tipoDescuento": "venta",
+        "idDescuento": "DES014",
+        "nombreDescuento": "Descuento especial",
+        "descripcionDescuento": "Descuento promocional",
+        "porcentajeDescuento": 8.0,
+        "estaActivoDescuento": true
+    },
+    {
+        "tipoDescuento": "venta",
+        "idDescuento": "DES015",
+        "nombreDescuento": "Descuento de aniversario",
+        "descripcionDescuento": "Descuento por aniversario de la tienda",
+        "porcentajeDescuento": 20.0,
+        "estaActivoDescuento": true
+    }
+]

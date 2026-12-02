@@ -1,0 +1,58 @@
+[
+    {
+        "idInsumo": "INS001",
+        "nombreInsumo": "Papel bond",
+        "cantidadInsumo": 4960.0,
+        "unidadDeMedidaInsumo": "hojas",
+        "costoPorUnidadInsumo": 0.1
+    },
+    {
+        "idInsumo": "INS002",
+        "nombreInsumo": "Tinta negra",
+        "cantidadInsumo": 987.5,
+        "unidadDeMedidaInsumo": "ml",
+        "costoPorUnidadInsumo": 0.5
+    },
+    {
+        "idInsumo": "INS003",
+        "nombreInsumo": "Tinta cian",
+        "cantidadInsumo": 496.9999999999999,
+        "unidadDeMedidaInsumo": "ml",
+        "costoPorUnidadInsumo": 0.5
+    },
+    {
+        "idInsumo": "INS004",
+        "nombreInsumo": "Tinta magenta",
+        "cantidadInsumo": 496.9999999999999,
+        "unidadDeMedidaInsumo": "ml",
+        "costoPorUnidadInsumo": 0.5
+    },
+    {
+        "idInsumo": "INS005",
+        "nombreInsumo": "Tinta amarilla",
+        "cantidadInsumo": 500.0,
+        "unidadDeMedidaInsumo": "ml",
+        "costoPorUnidadInsumo": 0.5
+    },
+    {
+        "idInsumo": "INS006",
+        "nombreInsumo": "Cartulina",
+        "cantidadInsumo": 300.0,
+        "unidadDeMedidaInsumo": "hojas",
+        "costoPorUnidadInsumo": 1.5
+    },
+    {
+        "idInsumo": "INS007",
+        "nombreInsumo": "Papel fotográfico",
+        "cantidadInsumo": 200.0,
+        "unidadDeMedidaInsumo": "hojas",
+        "costoPorUnidadInsumo": 2.0
+    },
+    {
+        "idInsumo": "INS008",
+        "nombreInsumo": "Material engargolado",
+        "cantidadInsumo": 100.0,
+        "unidadDeMedidaInsumo": "unidades",
+        "costoPorUnidadInsumo": 5.0
+    }
+]

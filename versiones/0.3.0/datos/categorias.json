@@ -1,0 +1,32 @@
+[
+    {
+        "idCategoria": "CAT000",
+        "nombreCategoria": "Sin categoría",
+        "descripcionCategoria": "Categoría predeterminada para artículos sin categoría asignada"
+    },
+    {
+        "idCategoria": "CAT001",
+        "nombreCategoria": "Papelería",
+        "descripcionCategoria": "Artículos generales de papelería"
+    },
+    {
+        "idCategoria": "CAT002",
+        "nombreCategoria": "Escolar",
+        "descripcionCategoria": "Artículos para estudiantes"
+    },
+    {
+        "idCategoria": "CAT003",
+        "nombreCategoria": "Oficina",
+        "descripcionCategoria": "Artículos para oficina"
+    },
+    {
+        "idCategoria": "CAT004",
+        "nombreCategoria": "Manualidades",
+        "descripcionCategoria": "Materiales para manualidades"
+    },
+    {
+        "idCategoria": "CAT005",
+        "nombreCategoria": "Accesorios",
+        "descripcionCategoria": "Accesorios diversos"
+    }
+]
