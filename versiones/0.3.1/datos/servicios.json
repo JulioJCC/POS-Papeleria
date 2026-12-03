@@ -1,0 +1,34 @@
+[
+    {
+        "idArticulo": "ART026",
+        "nombreArticulo": "Impresión blanco y negro",
+        "descripcionArticulo": "Impresión de documentos en papel bond con tinta negra",
+        "precioArticulo": 2.0,
+        "estaActivoArticulo": true,
+        "consumoDeInsumo": {
+            "INS002": 0.5,
+            "INS001": 1.0
+        }
+    },
+    {
+        "idArticulo": "ART027",
+        "nombreArticulo": "Fotocopiado",
+        "descripcionArticulo": "Reproducción de documentos en papel bond",
+        "precioArticulo": 1.5,
+        "estaActivoArticulo": true,
+        "consumoDeInsumo": {
+            "INS002": 0.3,
+            "INS001": 1.0
+        }
+    },
+    {
+        "idArticulo": "ART028",
+        "nombreArticulo": "Engargolado sencillo",
+        "descripcionArticulo": "Encuadernado de documentos mediante espiral de plástico",
+        "precioArticulo": 35.0,
+        "estaActivoArticulo": true,
+        "consumoDeInsumo": {
+            "INS003": 1.0
+        }
+    }
+]
