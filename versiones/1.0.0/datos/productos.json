@@ -1,0 +1,102 @@
+[
+    {
+        "idArticulo": "ART001",
+        "nombreArticulo": "Cuaderno profesional",
+        "descripcionArticulo": "Cuaderno profesional de 100 hojas rayadas",
+        "precioArticulo": 45.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD001",
+        "cantidadProducto": 27,
+        "idCategoria": "CAT001"
+    },
+    {
+        "idArticulo": "ART002",
+        "nombreArticulo": "Bolígrafo azul",
+        "descripcionArticulo": "Bolígrafo de tinta azul de punta mediana",
+        "precioArticulo": 8.5,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD002",
+        "cantidadProducto": 100,
+        "idCategoria": "CAT001"
+    },
+    {
+        "idArticulo": "ART003",
+        "nombreArticulo": "Resma de papel",
+        "descripcionArticulo": "Paquete de 500 hojas blancas tamaño carta",
+        "precioArticulo": 120.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD003",
+        "cantidadProducto": 20,
+        "idCategoria": "CAT001"
+    },
+    {
+        "idArticulo": "ART004",
+        "nombreArticulo": "Marcador permanente",
+        "descripcionArticulo": "Marcador permanente de tinta negra",
+        "precioArticulo": 18.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD004",
+        "cantidadProducto": 45,
+        "idCategoria": "CAT001"
+    },
+    {
+        "idArticulo": "ART005",
+        "nombreArticulo": "Lápiz HB",
+        "descripcionArticulo": "Lápiz de grafito HB para escritura escolar",
+        "precioArticulo": 6.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD005",
+        "cantidadProducto": 80,
+        "idCategoria": "CAT002"
+    },
+    {
+        "idArticulo": "ART006",
+        "nombreArticulo": "Borrador blanco",
+        "descripcionArticulo": "Borrador de goma para lápiz",
+        "precioArticulo": 7.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD006",
+        "cantidadProducto": 60,
+        "idCategoria": "CAT002"
+    },
+    {
+        "idArticulo": "ART007",
+        "nombreArticulo": "Juego de geometría",
+        "descripcionArticulo": "Juego escolar con regla, escuadras y transportador",
+        "precioArticulo": 35.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD007",
+        "cantidadProducto": 25,
+        "idCategoria": "CAT002"
+    },
+    {
+        "idArticulo": "ART008",
+        "nombreArticulo": "Colores",
+        "descripcionArticulo": "Caja escolar con 12 lápices de colores",
+        "precioArticulo": 48.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD008",
+        "cantidadProducto": 15,
+        "idCategoria": "CAT002"
+    },
+    {
+        "idArticulo": "ART009",
+        "nombreArticulo": "Folder tamaño carta",
+        "descripcionArticulo": "Folder de plástico para organizar documentos",
+        "precioArticulo": 15.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD009",
+        "cantidadProducto": 50,
+        "idCategoria": "CAT003"
+    },
+    {
+        "idArticulo": "ART010",
+        "nombreArticulo": "Engrapadora de escritorio",
+        "descripcionArticulo": "Engrapadora metálica para uso de oficina",
+        "precioArticulo": 95.0,
+        "estaActivoArticulo": true,
+        "codigoProducto": "PROD010",
+        "cantidadProducto": 12,
+        "idCategoria": "CAT003"
+    }
+]
