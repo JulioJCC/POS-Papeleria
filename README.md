@@ -1,5 +1,5 @@
 # Punto de Venta Desktop Papelería
-Proyecto basado en la administración de punto de venta de una papelería.
+El sistema resuelve las dificultades del control manual permitiendo administrar productos, servicios, inventario, categorías, descuentos y ventas mediante una interfaz gráfica organizada, garantizando la persistencia local de los datos en archivos .JSON
 
 ## Para compilar
 Dependencias e instrucciones:
@@ -15,3 +15,9 @@ Necesitarás la instalación de las siguientes dependencias.
 - Busca e instala la extensión de Java en VS Code en caso de que no la tengas.
 - Abre la carpeta contenedora del código mediante File -> Open Folder... o presionando Ctrl + k y Ctrl + o.
 - Presiona el botón "Run Java" localizado en la esquina superior derecha.
+
+## Colaboradores
+- Chan Celmo Julio Jesús
+- Gutiérrez Sosa Brandon Alexander
+- Mendoza Vázquez José Antonio
+- Pool Tamay Luis Fernando
