@@ -11,6 +11,8 @@ Necesitarás la instalación de las siguientes dependencias.
 - **Visual Studio Code** https://code.visualstudio.com/download
 - **Java Platform Extension for Visual Studio Code** *(Descargable dentro de Visual Studio Code)*
 
+Para ejecutarlo correctamente necesitaras del sistema operativo Windows 10/11.
+
 ### Instrucciones
 - Busca e instala la extensión de Java en VS Code en caso de que no la tengas.
 - Abre la carpeta contenedora del código mediante File -> Open Folder... o presionando Ctrl + k y Ctrl + o.
