@@ -1,8 +1,15 @@
 # Punto de Venta Desktop Papelería
 Proyecto basado en la administración de punto de venta de una papelería.
 
-## Instrucciones de compilación
-Necesitarás la instalación de las siguientes dependencias
+## Para compilación
+### Dependencias
+Necesitarás la instalación de las siguientes dependencias.
 - **Java 8+** https://www.java.com/es/download/
 - **Java JDK 27** https://www.oracle.com/java/technologies/downloads/
 - **Visual Studio Code** https://code.visualstudio.com/download
+- **Java Platform Extension for Visual Studio Code** *(Descargable dentro de Visual Studio Code)*
+
+### Instrucciones
+- Busca e instala la extensión de Java en VS Code en caso de que no la tengas.
+- Abre la carpeta contenedora del código mediante File -> Open Folder... o presionando Ctrl + k y Ctrl + o.
+- Presiona el botón "Run Java" localizado en la esquina superior derecha.
