@@ -18,6 +18,13 @@ Para ejecutarlo correctamente necesitaras del sistema operativo Windows 10/11.
 - Abre la carpeta contenedora del código mediante File -> Open Folder... o presionando Ctrl + k y Ctrl + o.
 - Presiona el botón "Run Java" localizado en la esquina superior derecha.
 
+## Alcance y funcionalidades principales
+- **Administración comercial:** Gestiona, es decir registra, consulta, modifica y desactiva tanto productos como servicios (junto los insumos asociados a los servicios). Clasifica por categorías y configura descuentos aplicables por producto, categoría o total de venta.
+- **Gestión de inventario:** Consulta las existencias de productos e insumos disponibles y actualiza el inventario cada vez que una venta es concretada.
+- **Punto de venta y cobro:** Registra ventas con cálculo automático de subtotales, descuentos y totales. Selecciona entre tres métodos de pago (Efectivo, tarjeta o transferencia) y procede a la generación del ticket.
+- **Reportes:** Consulta los ingresos recaudados, número de ventas realizadas y sus registros junto a su ticket en orden cronológico (El ticket de cada venta enlista los productos y/o servicios vendidos).
+- **Persistencia local:** Guarda y carga automáticamente en el sistema los datos en formato .JSON que fueron creados durante su ejecución.
+
 ## Colaboradores
 - Chan Celmo Julio Jesús
 - Gutiérrez Sosa Brandon Alexander
